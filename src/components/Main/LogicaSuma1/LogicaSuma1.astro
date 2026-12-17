@@ -1,0 +1,195 @@
+---
+// src/components/Main/LogicaSuma1/LogicaSuma1.astro
+---
+
+<div class="flex min-h-dvh items-center justify-center overflow-auto bg-slate-300 p-5 font-['Segoe_UI',Roboto,Helvetica,Arial,sans-serif]">
+  <div class="relative flex h-[1000px] w-[750px] shrink-0 flex-col justify-between overflow-hidden bg-white shadow-[0_20px_50px_rgba(18,30,42,0.25)]">
+    <!-- Formas geométricas de fondo -->
+    <div class="absolute top-[330px] left-0 h-[360px] w-full bg-[#224058] z-1"></div>
+    <div class="absolute top-[690px] left-0 h-[28px] w-full bg-[#99B1C2] z-1"></div>
+    <div class="absolute top-[150px] right-[-120px] h-[55px] w-[500px] -rotate-[45deg] bg-[#99B1C2] z-1"></div>
+    <div class="absolute top-[230px] right-[-140px] h-[380px] w-[520px] -rotate-[45deg] bg-[#2F536F] z-1"></div>
+    <div class="absolute bottom-[110px] right-[-110px] h-[60px] w-[480px] rotate-[45deg] bg-[#E6ECF1] z-1"></div>
+
+    <!-- Header -->
+    <header class="relative z-3 px-[60px] pt-[65px]">
+      <p class="mb-2.5 text-[26px] font-medium tracking-[0.5px] text-[#2F536F]">Framework</p>
+      <hr class="mb-6 h-0 w-[85%] border-[3px] border-[#99B1C2]" />
+      <h1 class="text-[64px] font-extrabold leading-[1.05] tracking-[-1px] text-[#224058]">
+        Lógica Suma 1
+      </h1>
+    </header>
+
+    <!-- Hexágono SVG posicionado a 20px del margen derecho -->
+    <div class="absolute top-[52%] right-5 z-2 h-[460px] w-[410px] -translate-y-1/2">
+      <svg
+        class="h-full w-full drop-shadow-[0_12px_24px_rgba(18,30,42,0.25)]"
+        viewBox="0 0 400 440"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <defs>
+          <!-- Máscara hexagonal interior -->
+          <clipPath id="hex-clip">
+            <polygon points="200,20 375,120 375,320 200,420 25,320 25,120" />
+          </clipPath>
+        </defs>
+
+        <!-- Borde exterior del hexágono -->
+        <polygon points="200,4 390,112 390,328 200,436 10,328 10,112" fill="#99B1C2" />
+        <!-- Fondo interior blanco -->
+        <polygon points="200,20 375,120 375,320 200,420 25,320 25,120" fill="#FFFFFF" />
+
+        <!-- Ilustración interior recortada por el hexágono -->
+        <g clip-path="url(#hex-clip)">
+          <!-- Silueta de edificios de fondo -->
+          <rect x="35" y="180" width="40" height="140" fill="#E6ECF1" />
+          <rect x="85" y="140" width="45" height="180" fill="#D5E0E8" />
+          <rect x="140" y="165" width="35" height="155" fill="#E6ECF1" />
+          <rect x="270" y="130" width="55" height="190" fill="#D5E0E8" />
+          <rect x="335" y="175" width="40" height="145" fill="#E6ECF1" />
+
+          <!-- Estructura arquitectónica base (izquierda) -->
+          <rect x="65" y="210" width="70" height="110" fill="#99B1C2" opacity="0.5" />
+          <line x1="65" y1="235" x2="135" y2="235" stroke="#FFFFFF" stroke-width="3" />
+          <line x1="65" y1="260" x2="135" y2="260" stroke="#FFFFFF" stroke-width="3" />
+          <line x1="65" y1="285" x2="135" y2="285" stroke="#FFFFFF" stroke-width="3" />
+          <line x1="88" y1="210" x2="88" y2="320" stroke="#FFFFFF" stroke-width="3" />
+          <line x1="112" y1="210" x2="112" y2="320" stroke="#FFFFFF" stroke-width="3" />
+
+          <!-- Grúa de torre (izquierda) -->
+          <rect
+            x="42"
+            y="120"
+            width="10"
+            height="200"
+            fill="none"
+            stroke="#224058"
+            stroke-width="2"
+          />
+          <line x1="25" y1="120" x2="145" y2="120" stroke="#224058" stroke-width="3" />
+          <line x1="47" y1="95" x2="25" y2="120" stroke="#224058" stroke-width="1.5" />
+          <line x1="47" y1="95" x2="145" y2="120" stroke="#224058" stroke-width="1.5" />
+          <line x1="125" y1="120" x2="125" y2="165" stroke="#2F536F" stroke-width="1.5" />
+
+          <!-- Plataforma / Cimentación 3D inferior -->
+          <polygon points="20,315 200,340 380,315 380,430 20,430" fill="#224058" />
+          <polygon points="20,315 200,340 380,315 200,295" fill="#99B1C2" opacity="0.45" />
+          <!-- Líneas de estructura en la base -->
+          <line x1="200" y1="340" x2="200" y2="430" stroke="#121E2A" stroke-width="3" />
+          <line x1="60" y1="322" x2="60" y2="420" stroke="#2F536F" stroke-width="2" />
+          <line x1="110" y1="329" x2="110" y2="420" stroke="#2F536F" stroke-width="2" />
+          <line x1="160" y1="336" x2="160" y2="420" stroke="#2F536F" stroke-width="2" />
+          <line x1="250" y1="334" x2="250" y2="420" stroke="#2F536F" stroke-width="2" />
+          <line x1="310" y1="325" x2="310" y2="420" stroke="#2F536F" stroke-width="2" />
+
+          <!-- Torre de bloques STRATEGY -->
+          <g
+            transform="translate(182, 118)"
+            font-family="sans-serif"
+            font-weight="800"
+            font-size="16"
+            text-anchor="middle"
+          >
+            <!-- S -->
+            <rect x="0" y="0" width="32" height="25" rx="3" fill="#224058" />
+            <text x="16" y="18" fill="#FFFFFF">
+              S
+            </text>
+            <!-- T -->
+            <rect x="0" y="25" width="32" height="25" rx="3" fill="#99B1C2" />
+            <text x="16" y="43" fill="#121E2A">
+              T
+            </text>
+            <!-- R -->
+            <rect x="0" y="50" width="32" height="25" rx="3" fill="#2F536F" />
+            <text x="16" y="68" fill="#FFFFFF">
+              R
+            </text>
+            <!-- A -->
+            <rect x="0" y="75" width="32" height="25" rx="3" fill="#99B1C2" />
+            <text x="16" y="93" fill="#121E2A">
+              A
+            </text>
+            <!-- T -->
+            <rect x="0" y="100" width="32" height="25" rx="3" fill="#224058" />
+            <text x="16" y="118" fill="#FFFFFF">
+              T
+            </text>
+            <!-- E -->
+            <rect x="0" y="125" width="32" height="25" rx="3" fill="#99B1C2" />
+            <text x="16" y="143" fill="#121E2A">
+              E
+            </text>
+            <!-- G -->
+            <rect x="0" y="150" width="32" height="25" rx="3" fill="#2F536F" />
+            <text x="16" y="168" fill="#FFFFFF">
+              G
+            </text>
+            <!-- Y -->
+            <rect x="0" y="175" width="32" height="25" rx="3" fill="#99B1C2" />
+            <text x="16" y="193" fill="#121E2A">
+              Y
+            </text>
+          </g>
+
+          <!-- Grúa Excavadora / Brazo Mecánico (derecha) -->
+          <!-- Oruga -->
+          <rect x="260" y="305" width="95" height="22" rx="11" fill="#121E2A" />
+          <circle cx="275" cy="316" r="5" fill="#99B1C2" />
+          <circle cx="297" cy="316" r="5" fill="#99B1C2" />
+          <circle cx="319" cy="316" r="5" fill="#99B1C2" />
+          <circle cx="341" cy="316" r="5" fill="#99B1C2" />
+          <!-- Cabina -->
+          <rect x="280" y="235" width="60" height="70" rx="6" fill="#2F536F" />
+          <rect x="288" y="245" width="30" height="32" rx="4" fill="#E6ECF1" />
+          <!-- Brazo articulado -->
+          <path d="M295,255 L265,175 L278,168 L308,248 Z" fill="#224058" />
+          <path d="M270,175 L198,90 L210,80 L282,165 Z" fill="#99B1C2" />
+          <circle cx="272" cy="172" r="10" fill="#224058" />
+          <circle cx="198" cy="86" r="9" fill="#224058" />
+          <!-- Cable y garra sobre la S -->
+          <line x1="198" y1="95" x2="198" y2="118" stroke="#121E2A" stroke-width="3" />
+          <rect x="188" y="112" width="20" height="6" fill="#121E2A" />
+
+          <!-- Escalera izquierda -->
+          <line x1="145" y1="185" x2="145" y2="320" stroke="#224058" stroke-width="3" />
+          <line x1="168" y1="185" x2="168" y2="320" stroke="#224058" stroke-width="3" />
+          <line x1="145" y1="205" x2="168" y2="205" stroke="#224058" stroke-width="2" />
+          <line x1="145" y1="228" x2="168" y2="228" stroke="#224058" stroke-width="2" />
+          <line x1="145" y1="251" x2="168" y2="251" stroke="#224058" stroke-width="2" />
+          <line x1="145" y1="274" x2="168" y2="274" stroke="#224058" stroke-width="2" />
+          <line x1="145" y1="297" x2="168" y2="297" stroke="#224058" stroke-width="2" />
+
+          <!-- Figuras minimalistas de equipo -->
+          <!-- Persona 1 (en escalera) -->
+          <circle cx="155" cy="145" r="6" fill="#121E2A" />
+          <rect x="150" y="152" width="10" height="20" rx="3" fill="#2F536F" />
+          <line x1="150" y1="172" x2="147" y2="185" stroke="#121E2A" stroke-width="3" />
+          <line x1="160" y1="172" x2="165" y2="185" stroke="#121E2A" stroke-width="3" />
+          <line x1="160" y1="156" x2="182" y2="148" stroke="#2F536F" stroke-width="3" />
+          <!-- Casco -->
+          <path d="M148,144 A7,7 0 0,1 162,144 Z" fill="#99B1C2" />
+
+          <!-- Persona 2 (base izquierda) -->
+          <circle cx="122" cy="272" r="5.5" fill="#121E2A" />
+          <rect x="117" y="279" width="10" height="20" rx="3" fill="#99B1C2" />
+          <line x1="119" y1="299" x2="115" y2="318" stroke="#121E2A" stroke-width="3" />
+          <line x1="125" y1="299" x2="128" y2="318" stroke="#121E2A" stroke-width="3" />
+
+          <!-- Persona 3 (base derecha) -->
+          <circle cx="235" cy="272" r="5.5" fill="#121E2A" />
+          <rect x="230" y="279" width="10" height="20" rx="3" fill="#224058" />
+          <line x1="232" y1="299" x2="229" y2="318" stroke="#121E2A" stroke-width="3" />
+          <line x1="238" y1="299" x2="241" y2="318" stroke="#121E2A" stroke-width="3" />
+        </g>
+      </svg>
+    </div>
+
+    <!-- Footer -->
+    <footer class="relative z-3 flex items-center justify-between bg-[#E6ECF1] px-[60px] py-[22px]">
+      <p class="text-[18px] font-semibold text-[#121E2A]">2025</p>
+      <p class="text-[18px] font-semibold text-[#121E2A]">Lcdo. Erik Tory</p>
+    </footer>
+  </div>
+</div>
