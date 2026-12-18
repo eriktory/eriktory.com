@@ -3,25 +3,34 @@
 ---
 
 <div class="flex min-h-dvh items-center justify-center overflow-auto bg-slate-300 p-5 font-['Segoe_UI',Roboto,Helvetica,Arial,sans-serif]">
-  <div class="relative flex h-[1000px] w-[750px] shrink-0 flex-col justify-between overflow-hidden bg-white shadow-[0_20px_50px_rgba(18,30,42,0.25)]">
+  <div class="relative flex h-250 w-187.5 shrink-0 flex-col justify-between overflow-hidden bg-white shadow-[0_20px_50px_rgba(18,30,42,0.25)]">
     <!-- Formas geométricas de fondo -->
-    <div class="absolute top-[330px] left-0 h-[360px] w-full bg-[#224058] z-1"></div>
-    <div class="absolute top-[690px] left-0 h-[28px] w-full bg-[#99B1C2] z-1"></div>
-    <div class="absolute top-[150px] right-[-120px] h-[55px] w-[500px] -rotate-[45deg] bg-[#99B1C2] z-1"></div>
-    <div class="absolute top-[230px] right-[-140px] h-[380px] w-[520px] -rotate-[45deg] bg-[#2F536F] z-1"></div>
-    <div class="absolute bottom-[110px] right-[-110px] h-[60px] w-[480px] rotate-[45deg] bg-[#E6ECF1] z-1"></div>
+    <div class="absolute top-75.5 left-0 h-7 w-full bg-[#99B1C2] z-1"></div>
+    <div class="absolute top-82.5 left-0 h-90 w-full bg-[#224058] z-1"></div>
+    <div class="absolute top-172.5 left-0 h-7 w-full bg-[#99B1C2] z-1"></div>
+    <div class="hidden absolute inset-0 z-0">
+      <div class="absolute top-72 -right-35 h-120 w-120 -rotate-45 bg-[#2F536F] z-1"></div>
+      <div class="absolute top-37.5 -right-30 h-13.75 w-125 -rotate-45 bg-[#99B1C2] z-1"></div>
+      <div class="absolute bottom-27.5 -right-27.5 h-15 w-120 rotate-45 bg-[#E6ECF1] z-1"></div>
+    </div> 
 
-    <!-- Header -->
-    <header class="relative z-3 px-[60px] pt-[65px]">
-      <p class="mb-2.5 text-[26px] font-medium tracking-[0.5px] text-[#2F536F]">Framework</p>
-      <hr class="mb-6 h-0 w-[85%] border-[3px] border-[#99B1C2]" />
-      <h1 class="text-[64px] font-extrabold leading-[1.05] tracking-[-1px] text-[#224058]">
-        Lógica Suma 1
-      </h1>
-    </header>
+    <!-- Title -->
+    <div id="titles" class="relative px-12 z-10 ">
+      <div id="subtitle" class="pt-62.5">
+        <p class="mb-2.5 text-[36px] font-bold tracking-[0.5px] text-[#2F536F]">Framework</p>
+      </div>
+      <div id="title" class="pt-32">
+        <h1 class="text-[50px] font-extrabold leading-[1.05] tracking-[3px] text-white">
+          Lógica
+        </h1>
+        <h1 class="text-[74px] font-extrabold leading-20 tracking-[3px] text-white">
+          Suma 1
+        </h1>
+      </div>
+    </div>
 
     <!-- Hexágono SVG posicionado a 20px del margen derecho -->
-    <div class="absolute top-[52%] right-5 z-2 h-[460px] w-[410px] -translate-y-1/2">
+    <div class="absolute top-[51%] right-1 z-2 h-90 w-102.5 -translate-y-1/2">
       <svg
         class="h-full w-full drop-shadow-[0_12px_24px_rgba(18,30,42,0.25)]"
         viewBox="0 0 400 440"
@@ -187,9 +196,9 @@
     </div>
 
     <!-- Footer -->
-    <footer class="relative z-3 flex items-center justify-between bg-[#E6ECF1] px-[60px] py-[22px]">
-      <p class="text-[18px] font-semibold text-[#121E2A]">2025</p>
-      <p class="text-[18px] font-semibold text-[#121E2A]">Lcdo. Erik Tory</p>
+    <footer class="relative z-3 flex flex-col items-end bg-[#99B1C2] px-15 py-2">
+      <p class="text-[28px] font-bold text-[#121E2A]">Lcdo. Erik Tory</p>
     </footer>
+
   </div>
 </div>
