@@ -5,17 +5,17 @@ import Nav from './Nav/Nav.astro';
 import NavMenu from './Nav/NavMenu.astro';
 ---
 
-<header class="absolute inset-x-0 top-0 z-30">
-  <div class="relative mx-auto grid w-full max-w-7xl grid-cols-[1fr_auto] items-center px-4 pt-4 sm:grid-cols-[1fr_auto_1fr] sm:px-6 sm:pt-8 lg:px-10">
-    <div id="header-logo" class="col-start-1 justify-self-start">
+<header class="gbl:(absolute inset-x-0 top-0 z-30)">
+  <div class="gbl:(relative mx-auto grid w-full max-w-7xl grid-cols-[1fr_auto] items-center px-4 pt-4) sm:(grid-cols-[1fr_auto_1fr] px-6 pt-8) lg:(px-10)">
+    <div id="header-logo" class="gbl:(col-start-1 justify-self-start)">
       <Logo />
     </div>
 
-    <div id="header-cta" class="hidden sm:col-start-2 sm:flex justify-center">
+    <div id="header-cta" class="gbl:hidden sm:(col-start-2 flex justify-center)">
       <ButtonCTA />
     </div>
 
-    <div id="header-nav" class="col-start-2 sm:col-start-3 justify-self-end">
+    <div id="header-nav" class="gbl:(col-start-2 justify-self-end) sm:(col-start-3)">
       <Nav />
     </div>
 

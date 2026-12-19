@@ -49,8 +49,9 @@ const socialImageURL = new URL('/favicon-512.png', Astro.site);
 
   <body
     id="top"
-    class="bg-white text-slate-900 antialiased grid grid-rows-[minmax(100dvh,auto)_auto]">
-    <div class="relative">
+    class="gbl:(bg-white text-slate-900 antialiased grid grid-rows-[minmax(100dvh,auto)_auto])"
+  >
+    <div class="gbl:relative">
       <Header />
       <slot />
     </div>

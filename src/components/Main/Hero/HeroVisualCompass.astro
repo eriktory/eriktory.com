@@ -8,8 +8,11 @@ const mobile = await getImage({ src: mobileCompass, format: 'webp', quality: 85 
 const desktop = await getImage({ src: desktopCompass, format: 'webp', quality: 85 });
 ---
 
-<div class="relative order-2 mt-auto overflow-hidden sm:absolute sm:inset-0 sm:order-0 sm:mt-0 z-0" aria-hidden="true">
-  <picture class="block sm:h-full">
+<div
+  class="gbl:(relative order-2 mt-auto overflow-hidden z-0) sm:(absolute inset-0 order-0 mt-0)"
+  aria-hidden="true"
+>
+  <picture class="gbl:block sm:h-full">
     <source media="(min-width: 640px)" srcset={desktop.src} type="image/webp" />
     <img
       src={mobile.src}
@@ -19,13 +22,13 @@ const desktop = await getImage({ src: desktopCompass, format: 'webp', quality: 8
       loading="eager"
       fetchpriority="high"
       decoding="async"
-      class="block h-auto w-full sm:h-full sm:object-cover sm:object-right"
+      class="gbl:(block h-auto w-full) sm:(h-full object-cover object-right)"
     />
   </picture>
 
   <!-- Velo sobre toda la imagen, solo en móvil -->
-<div class="pointer-events-none absolute inset-0 bg-slate-50/75 sm:hidden"></div> 
+  <div class="mv:(pointer-events-none absolute inset-0 bg-slate-50/75) sm:hidden"></div>
 
-<!-- Fundido superior, solo en móvil: une la imagen con el fondo del texto -->
-<div class="pointer-events-none absolute inset-x-0 top-0 h-20 bg-linear-to-b from-slate-50 to-transparent sm:hidden"></div>
+  <!-- Fundido superior, solo en móvil: une la imagen con el fondo del texto -->
+  <div class="mv:(pointer-events-none absolute inset-x-0 top-0 h-20 bg-linear-to-b from-slate-50 to-transparent) sm:hidden"></div>
 </div>

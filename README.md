@@ -5,7 +5,7 @@ Sitio web personal de Erik Tory, consultor estratégico. Presenta servicios de e
 ## Stack
 
 - [Astro](https://astro.build/) (salida estática)
-- [Tailwind CSS](https://tailwindcss.com/) vía `@tailwindcss/vite`
+- [UnoCSS](https://unocss.dev/) vía la integración de Astro
 - TypeScript
 - Despliegue automático en GitHub Pages
 
@@ -35,8 +35,18 @@ src/
 ├── components/    Componentes de Header, Footer y Main
 ├── layouts/       Layout base
 ├── pages/         Rutas (index, 404)
-└── styles/        Estilos globales y tema de Tailwind
+└── styles/        Estilos globales y configuración de UnoCSS
 ```
+
+## Breakpoints
+
+Las clases usan prefijos de breakpoint:
+
+- `gbl:` para estilos que se aplican a todos los dispositivos.
+- `mv:` para estilos exclusivos de móviles (ancho menor a 640px).
+- `sm:`, `md:`, `lg:`, `xl:` y `2xl:` para los puntos de pantalla habituales.
+
+Se pueden agrupar utilidades: `gbl:(grid grid-cols-1) md:(grid-cols-2)`.
 
 ## Despliegue
 
