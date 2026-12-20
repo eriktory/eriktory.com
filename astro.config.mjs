@@ -10,6 +10,10 @@ export default defineConfig({
   site: 'https://eriktory.com',
   integrations: [react(), sitemap(), UnoCSS({ injectReset: true })],
 
+  devToolbar: {
+    enabled: false,
+  },
+
   vite: {
     plugins: [],
   },
