@@ -16,8 +16,8 @@ const { Content } = await render(doc);
 const { title, description, date, author } = doc.data;
 ---
 
-<Layout title={title} description={description}>
-  <DocLayout title={title} description={description} date={date} author={author}>
+<Layout title={title} description={description} showHeader={false}>
+  <DocLayout title={title} description={description} date={date} author={author} showHeader={false}>
     <Content />
   </DocLayout>
 </Layout>

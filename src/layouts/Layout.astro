@@ -6,11 +6,13 @@ import '../styles/global.css';
 interface Props {
   title?: string;
   description?: string;
+  showHeader?: boolean;
 }
 
 const {
   title = 'Erik Tory — Consultor estratégico',
   description = 'Diseño e implementación de ecosistemas digitales de IA, integrados eficientemente para optimizar la gestión estrategica, automatizar procesos y potenciar las capacidades operativas de tu organización.',
+  showHeader = true,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -52,7 +54,7 @@ const socialImageURL = new URL('/favicon-512.png', Astro.site);
     class="gbl:(bg-white text-slate-900 antialiased grid grid-rows-[minmax(100dvh,auto)_auto])"
   >
     <div class="gbl:relative gbl:min-w-0">
-      <Header />
+      {showHeader && <Header />}
       <slot />
     </div>
     <Footer />
