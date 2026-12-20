@@ -8,11 +8,8 @@ const mobile = await getImage({ src: mobileCompass, format: 'webp', quality: 85 
 const desktop = await getImage({ src: desktopCompass, format: 'webp', quality: 85 });
 ---
 
-<div
-  class="gbl:(relative order-2 mt-auto overflow-hidden z-0) sm:(absolute inset-0 order-0 mt-0)"
-  aria-hidden="true"
->
-  <picture class="gbl:block sm:h-full">
+<div class="gbl:(absolute inset-0 overflow-hidden z-0)" aria-hidden="true">
+  <picture class="gbl:(absolute inset-0)">
     <source media="(min-width: 640px)" srcset={desktop.src} type="image/webp" />
     <img
       src={mobile.src}
@@ -22,7 +19,7 @@ const desktop = await getImage({ src: desktopCompass, format: 'webp', quality: 8
       loading="eager"
       fetchpriority="high"
       decoding="async"
-      class="gbl:(block h-auto w-full) sm:(h-full object-cover object-right)"
+      class="gbl:(absolute inset-0 h-full w-full object-cover object-center) sm:(object-right)"
     />
   </picture>
 
