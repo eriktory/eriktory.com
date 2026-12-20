@@ -2,7 +2,7 @@
 // src/components/Main/Hero/HeroVisualCompass.astro
 import { getImage } from 'astro:assets';
 import mobileCompass from '../../../assets/HeroImages/hero_01_mv_light.jpg';
-import desktopCompass from '../../../assets/HeroImages/light-compass-image.png';
+import desktopCompass from '../../../assets/HeroImages/light-compass-image.webp';
 
 const mobile = await getImage({ src: mobileCompass, format: 'webp', quality: 85 });
 const desktop = await getImage({ src: desktopCompass, format: 'webp', quality: 85 });
