@@ -1,5 +1,12 @@
 // uno.config.ts
-import { defineConfig, presetWind4, transformerVariantGroup, transformerDirectives } from 'unocss';
+import {
+  defineConfig,
+  presetUno,
+  presetWind4,
+  presetTypography,
+  transformerVariantGroup,
+  transformerDirectives,
+} from 'unocss';
 import type { Variant } from 'unocss';
 
 // Mobile-only variant: applies below the `sm` breakpoint (640px).
@@ -16,7 +23,7 @@ const mvVariant: Variant = {
 };
 
 export default defineConfig({
-  presets: [presetWind4()],
+  presets: [presetWind4(), presetUno(), presetTypography()],
   transformers: [transformerVariantGroup(), transformerDirectives()],
   variants: [mvVariant],
   theme: {
